@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false   # no later step pushes, so the token does not need to stay in the checkout
 
       # The SDK version comes from global.json so CI and local builds use the same one.
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6
         with:
           global-json-file: global.json
 
